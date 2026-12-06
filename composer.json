@@ -18,7 +18,7 @@
         "illuminate/notifications": "^10.48|^11.46.2|^12.50|^13.0",
         "illuminate/support": "^10.48|^11.46.2|^12.50|^13.0",
         "illuminate/http": "^10.48|^11.46.2|^12.50|^13.0",
-        "guzzlehttp/guzzle": "^6.5.5|^7.0.1"
+        "guzzlehttp/guzzle": "^6.5.5|^7.0.1|^8.0.0"
     },
     "require-dev": {
         "phpunit/phpunit": "^10.0|^11.0|^12.0",
