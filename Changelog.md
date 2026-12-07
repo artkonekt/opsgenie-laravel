@@ -1,5 +1,13 @@
 # OpsGenie Notifications for Laravel
 
+## Unreleased
+##### 2026-XX-YY
+
+- Removed PHP 8.1 and 8.2 support
+- Removed Laravel 10 and 11 support
+- Removed the direct Guzzle dependency (illuminate/http handles it internally since Laravel 11)
+- Changed the minimum Laravel versions to v12.71 and v13.40, respectively
+
 ## 1.5.1
 ##### 2026-12-07
 
