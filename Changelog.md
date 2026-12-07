@@ -1,7 +1,7 @@
 # OpsGenie Notifications for Laravel
 
-## Unreleased
-##### 2026-XX-YY
+## 1.5.1
+##### 2026-12-07
 
 - Allow Guzzle v8 thanks [Johnson Page](https://github.com/jwpage) #6
 
