@@ -15,7 +15,7 @@
     ],
     "require": {
         "php": "^8.3",
-        "illuminate/notifications": "13.44.1",
+        "illuminate/notifications": "^12.74|^13.44.1",
         "illuminate/support": "^12.74|^13.44.1",
         "illuminate/http": "^12.74|^13.44.1"
     },
