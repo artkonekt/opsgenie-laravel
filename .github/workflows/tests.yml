@@ -40,6 +40,6 @@ jobs:
       - name: Lock Laravel Version
         run: composer require "laravel/framework:${{ matrix.laravel }}.*" --no-update -v
       - name: Composer Install
-        run: composer install --prefer-dist --no-progress --no-interaction
+        run: composer update --prefer-dist --no-progress --no-interaction --no-security-blocking
       - name: Run Tests
         run: php vendor/bin/phpunit --testdox
