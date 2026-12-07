@@ -1,7 +1,7 @@
 # OpsGenie Notifications for Laravel
 
-## Unreleased
-##### 2026-XX-YY
+## 1.6.0
+##### 2026-12-07
 
 - Removed PHP 8.1 and 8.2 support
 - Removed Laravel 10 and 11 support
