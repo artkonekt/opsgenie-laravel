@@ -1,5 +1,11 @@
 # OpsGenie Notifications for Laravel
 
+## Unreleased
+##### 2026-XX-YY
+
+- Changed the minimum Laravel versions to v12.77 and v13.46, respectively
+- Added PHP 8.6 support
+
 ## 1.6.0
 ##### 2026-12-07
 
